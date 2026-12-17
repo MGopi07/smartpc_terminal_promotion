@@ -1,0 +1,1 @@
+# smartpc_terminal_promotion
